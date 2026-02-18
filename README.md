@@ -1,0 +1,2 @@
+# Project-Anant-Lean-Agentic-AI-for-Sustainable-Finance-in-India
+Project Anant is an architectural initiative designed to operationalize cost, carbon, and complexity discipline in AI to unlock India's green capital potential. It directly addresses the critical bottleneck in sustainable finance: the high cost and complexity of due diligence, which prevents capital from flowing efficiently to green .
